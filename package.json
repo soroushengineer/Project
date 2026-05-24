@@ -1,0 +1,30 @@
+{
+  "name": "llm-agent-in-a-virtual-world",
+  "version": "1.0.0",
+  "description": "A TypeScript/Node.js warehouse grid-world that places an LLM agent in an observe-reason-act loop.",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "keywords": [
+    "llm",
+    "agent",
+    "typescript",
+    "nodejs",
+    "grid-world"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
